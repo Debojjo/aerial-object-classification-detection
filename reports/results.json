@@ -1,0 +1,14 @@
+{
+  "custom_cnn": {
+    "model": "custom_cnn",
+    "test_accuracy": 0.8837,
+    "test_precision": 0.9059,
+    "test_recall": 0.8191,
+    "test_f1": 0.8603,
+    "params": 254449,
+    "train_seconds": 1909.9,
+    "epochs_run": 20,
+    "final_train_acc": 0.8618,
+    "best_val_acc": 0.8529
+  }
+}
