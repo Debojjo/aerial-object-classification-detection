@@ -10,5 +10,29 @@
     "epochs_run": 20,
     "final_train_acc": 0.8618,
     "best_val_acc": 0.8529
+  },
+  "mobilenetv2": {
+    "model": "mobilenetv2",
+    "test_accuracy": 0.9767,
+    "test_precision": 0.9785,
+    "test_recall": 0.9681,
+    "test_f1": 0.9733,
+    "params": 2259265,
+    "train_seconds": 2879.1,
+    "epochs_run": 13,
+    "final_train_acc": 0.9917,
+    "best_val_acc": 0.9842
+  },
+  "efficientnetb0": {
+    "model": "efficientnetb0",
+    "test_accuracy": 0.986,
+    "test_precision": 0.9892,
+    "test_recall": 0.9787,
+    "test_f1": 0.984,
+    "params": 4050852,
+    "train_seconds": 4273.7,
+    "epochs_run": 13,
+    "final_train_acc": 0.9853,
+    "best_val_acc": 0.991
   }
 }
