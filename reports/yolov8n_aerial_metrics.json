@@ -1,0 +1,24 @@
+{
+  "model": "yolov8n_aerial",
+  "epochs_requested": 50,
+  "imgsz": 416,
+  "trained_on": "Colab GPU",
+  "test_precision": 0.8333,
+  "test_recall": 0.8011,
+  "test_mAP50": 0.8124,
+  "test_mAP50-95": 0.53,
+  "per_class": {
+    "Bird": {
+      "precision": 0.7712,
+      "recall": 0.6856,
+      "mAP50": 0.709,
+      "mAP50-95": 0.453
+    },
+    "drone": {
+      "precision": 0.8954,
+      "recall": 0.9167,
+      "mAP50": 0.9158,
+      "mAP50-95": 0.607
+    }
+  }
+}

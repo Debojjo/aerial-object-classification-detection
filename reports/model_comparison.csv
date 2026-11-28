@@ -1,0 +1,4 @@
+,test_accuracy,test_precision,test_recall,test_f1,params_M,train_minutes,epochs_run,final_train_acc,best_val_acc,train_minus_val_acc
+custom_cnn,0.8837,0.9059,0.8191,0.8603,0.25,31.8,20.0,0.8618,0.8529,0.0089
+mobilenetv2,0.9767,0.9785,0.9681,0.9733,2.26,48.0,13.0,0.9917,0.9842,0.0075
+efficientnetb0,0.986,0.9892,0.9787,0.984,4.05,71.2,13.0,0.9853,0.991,-0.0057
