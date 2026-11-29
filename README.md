@@ -2,6 +2,8 @@
 
 Deep-learning project that tells **birds from drones** in images. It classifies a whole image (Bird / Drone) with three models, and locates every bird and drone in a scene with a YOLOv8 detector. Everything is wrapped in a Streamlit app.
 
+**Live Demo:** https://aerial-object-classification-detection-72yhcqvyzriggdekzjzew6.streamlit.app/
+
 **Author:** Debojjo Talukdar
 
 ![Project pipeline](images/pipeline.png)
